@@ -26,4 +26,4 @@ De volgende stappen kort samengevat zijn:
 -	K-means met scores koppelen aan onderwerpen (zie hierboven)
 -	Lasso niet gebruiken voor voorspellingen betreft positiviteit en negativiteit (zie hierboven)
 -	K-means met woorden proberen weer te geven met word cloud (zie boven)
--       Bij de K-means met woorden ervoor zorgen ieder cluster een aparte bron bevat.
+-	Bij de K-means met woorden ervoor zorgen ieder cluster een aparte bron bevat.
