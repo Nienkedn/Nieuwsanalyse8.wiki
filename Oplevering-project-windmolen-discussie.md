@@ -1,4 +1,3 @@
-# Oplevering project windmolen discussie 
 Bij de oplevering van het project op 14-06-2019 zijn de volgende producten opgeleverd.
 
 Clustering woorden
